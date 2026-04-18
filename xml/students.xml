@@ -1,0 +1,10 @@
+<students>
+    <student>
+        <name>Dinesh</name>
+        <mark>90</mark>
+    </student>
+    <student>
+        <name>Kanishkaa</name>
+        <mark>99</mark>
+    </student>
+</students>
